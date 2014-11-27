@@ -19,6 +19,7 @@ Use `genFlow()` to declare the methods that your controller will execute in orde
 
 Suppose that we have an `/example` endpoint, mapped to `ExampleController`.
 
+```php
     <?hh
     class ExampleController extends BaseController {
       public ?DatabaseConnectionHandler $db = null;
@@ -59,7 +60,7 @@ Suppose that we have an `/example` endpoint, mapped to `ExampleController`.
           </base:layout>;
       }
     }
-
+```
 Notice how we `invariant()`: we need to establish a connection to the database prior to saving a record. We `invariant()` if we cannot get a database connection, and we `invariant()` when we are not able to store our record.
 
 When we `invariant()` (or, more generally, when we do not catch an `Exception`), the controller executes `renderError()` without terminating the execution of the other methods you listed in `genFlow()`.
