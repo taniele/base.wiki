@@ -7,7 +7,7 @@ Controllers inherit from `BaseController` or `BaseMutatorController`, and they a
 
 Lifecycle
 =========
-`ApiRunner` instantiates new controllers. Each time a new controllers is instantiated, the following happens:
+`ApiRunner` instantiates new controllers. Each time a new controller is instantiated, the following happens:
 - Parameters are parsed and filtered.
 - The controller's `init()` method is called. This is where you run your controller's initialisation logic (i.e. you can't override `__construct()`)
 - The controller's `genFlow()` method is called. This is where you tell your controller what it is going to do.
