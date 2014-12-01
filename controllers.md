@@ -3,7 +3,7 @@ Controllers
 
 Controllers in Base can respond to multiple routes, but perform only one action.
 
-Controllers inherit from `BaseController` or `BaseMutatorController`, and they are self-enforcing their lifecycle.
+Controllers inherit from `BaseController` or `BaseMutatorController`, and they self-enforce their lifecycle.
 
 Lifecycle
 =========
