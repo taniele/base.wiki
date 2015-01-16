@@ -18,9 +18,9 @@ Directory | Class suffix | Example
 enums/ | `Enum`, `Type` | `ExampleEnum`, `ExampleType`
 layouts/ | `:layout` (prefix) | `:layout:example`
 listeners/ | `Listener` | `ExampleListener`
-models/ | `Model` | `ExampleModel`
+[models/](Storage-models) | `Model` | `ExampleModel`
 providers/ | `Provider` | `ExampleProvider`
-storage/ | `Store` | `ExampleStore`
+[storage/](Storage-models) | `Store` | `ExampleStore`
 traits/ | `Trait` | `ExampleTrait`
 widgets/ | `:widget` (prefix) | `:widget:example`
 workers/ | `Worker` | `ExampleWorker`
