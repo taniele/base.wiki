@@ -73,4 +73,4 @@ Controllers inherit from `BaseController` (usually for `GET` requests) or from `
 
 Currently, Base does not enforce many rules against a `BaseMutatorController`, but in the future you can expect that:
 - Only instances of `BaseMutatorControllers` can persist or mutate data (i.e. no write on `GET`)
-- `BaseMutatorControllers` cannot render layouts (they can still return JSON responses).
+- `BaseMutatorControllers` cannot render layouts (though they can still return JSON responses).
