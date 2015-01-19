@@ -7,7 +7,7 @@ In Base, you will have Models and Stores.
 * A **Model** maps a document inside a collection and defines the properties you want to see in your documents, along with the name of the collection in which you will store this document.
 * A **Store** holds the logic that will allow you to save, retrieve and remove documents from your collections. You can create and extend stores in order to perform advanced tasks.
 
-## How Storage work
+## How Storage works
 To create a store, extend from `BaseStore`. At its simplest form, you will only need to specify the collection and model that will interact with the store.
 
 ```php
