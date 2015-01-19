@@ -166,7 +166,7 @@ class QueryStringToMongoIdController
   }
 
   public function retrieveUser() {
-    // If user_is not null and is a valid MongoId
+    // If user_id is not null and is a valid MongoId
     if ($this->param('user_id')) {
       $user = AddressBookStore::findById($this->param('user_id');
     }
